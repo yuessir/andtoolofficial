@@ -300,7 +300,7 @@ export default function HomePage() {
                 </h3>
                 <p className="text-slate-300 leading-relaxed">
                   回到你正在操作的電腦（Windows 請用右鍵「以系統管理員身分執行」開啟，Mac 請用
-                  sudo 開啟），在「遠端機房位址」格子貼上剛剛那串號碼，按下「建立連線通道
+                  系統會跳出詢問是否輸入管理員身份 開啟），在「遠端機房位址」格子貼上第三步複製的資料，按下「建立連線通道
                   (主控端)」。工具會自動啟動防倒數保護、自動幫你重開好乾淨的
                   AnyDesk，並顯示一組 <code className="text-sky-300">127.0.0.1:xxxxx</code>{" "}
                   入口號碼，點一下「📋 複製入口」！

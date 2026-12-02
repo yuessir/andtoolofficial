@@ -5,8 +5,8 @@
 export const siteConfig = {
   productName: "AnyDesk 連線加速與純淨助手",
   version: "v2.1.0",
-  windowsDownloadUrl: "https://tw.shp.ee/eCb9qg75",
-  macDownloadUrl: "https://tw.shp.ee/eCb9qg75",
+  windowsDownloadUrl: "https://tw.shp.ee/y6jUxddy",
+  macDownloadUrl: "https://tw.shp.ee/y6jUxddy",
   lineSupportId: "@751lumgr",
   lineSupportUrl: "https://line.me/R/ti/p/@751lumgr",
 };
