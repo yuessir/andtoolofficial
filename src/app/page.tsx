@@ -211,7 +211,7 @@ export default function HomePage() {
               電腦新手 1 分鐘看圖照做就會用
             </span>
             <h2 className="text-2xl sm:text-4xl font-bold text-white mt-2 mb-4">
-              專屬高速直連通道：超白話 4 步驟教學
+              專屬高速無倒數直連通道： 4 步驟教學
             </h2>
             <p className="text-slate-300 text-base">
               開始之前，先花 5 秒鐘分清楚你的兩台電腦是哪一台（按鈕才不會按錯喔！）：
@@ -224,7 +224,6 @@ export default function HomePage() {
               <div className="text-2xl mb-2">🏠 遠端那台電腦（軟體上寫：被控端）</div>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
                 就是放在<strong className="text-white">機房、公司或家裡，準備讓別人連進去控制</strong>的那台電腦。
-                這台電腦開好之後會給你一串「連線位址」。
               </p>
             </div>
             <div className="rounded-2xl border border-sky-500/40 bg-sky-950/30 p-6">
