@@ -221,13 +221,13 @@ export default function HomePage() {
           {/* 兩台電腦角色白話圖解卡 */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto mb-16">
             <div className="rounded-2xl border border-indigo-500/40 bg-indigo-950/30 p-6">
-              <div className="text-2xl mb-2">🏠 遠端那台電腦（軟體上寫：被控端）</div>
+              <div className="text-2xl mb-2">🏠 遠端那台電腦（被控端）</div>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
                 就是放在<strong className="text-white">機房、公司或家裡，準備讓別人連進去控制</strong>的那台電腦。
               </p>
             </div>
             <div className="rounded-2xl border border-sky-500/40 bg-sky-950/30 p-6">
-              <div className="text-2xl mb-2">💻 你手邊這台電腦（軟體上寫：主控端）</div>
+              <div className="text-2xl mb-2">💻 你手邊這台電腦（主控端）</div>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
                 就是<strong className="text-white">你現在人坐在前面、手握滑鼠正在操作</strong>的這台筆電或桌機。
                 （提醒：Windows 用戶在這台電腦請按右鍵選「以系統管理員身分執行」打開工具！）
